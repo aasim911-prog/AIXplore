@@ -1,0 +1,98 @@
+[
+    {
+        "name": "GitHub Copilot",
+        "category": "Coding",
+        "pricing": "Paid",
+        "description": "AI pair programmer that suggests code and functions in real-time.",
+        "website": "https://github.com/features/copilot",
+        "best_for": "Autocomplete, Refactoring, Boilerplate"
+    },
+    {
+        "name": "Cursor",
+        "category": "Coding",
+        "pricing": "Freemium",
+        "description": "An AI-first code editor designed to make you extraordinarily productive.",
+        "website": "https://cursor.sh/",
+        "best_for": "Full codebase editing, Chat with code"
+    },
+    {
+        "name": "ChatGPT (GPT-4o)",
+        "category": "Reasoning",
+        "pricing": "Freemium",
+        "description": "Versatile AI for reasoning, writing, and general assistance.",
+        "website": "https://chat.openai.com/",
+        "best_for": "General knowledge, Logic, Writing"
+    },
+    {
+        "name": "Claude 3.5 Sonnet",
+        "category": "Reasoning",
+        "pricing": "Freemium",
+        "description": "Top-tier AI model known for nuanced writing and coding abilities.",
+        "website": "https://claude.ai/",
+        "best_for": "Creative writing, Complex reasoning, Coding"
+    },
+    {
+        "name": "Beautiful.ai",
+        "category": "Presentation",
+        "pricing": "Paid",
+        "description": "Generative AI presentation software for beautiful slides.",
+        "website": "https://www.beautiful.ai/",
+        "best_for": "Professional slides, Corporate decks"
+    },
+    {
+        "name": "Gamma",
+        "category": "Presentation",
+        "pricing": "Freemium",
+        "description": "Create presentations, documents, and webpages in seconds.",
+        "website": "https://gamma.app/",
+        "best_for": "Fast deck creation, Visual storytelling"
+    },
+    {
+        "name": "Midjourney",
+        "category": "Image Gen",
+        "pricing": "Paid",
+        "description": "High-quality AI image generator with artistic style.",
+        "website": "https://www.midjourney.com/",
+        "best_for": "Artistic images, Photorealism"
+    },
+    {
+        "name": "ElevenLabs",
+        "category": "Voice",
+        "pricing": "Freemium",
+        "description": "The most realistic AI voice generator and text-to-speech.",
+        "website": "https://elevenlabs.io/",
+        "best_for": "Voice cloning, Narrations"
+    },
+    {
+        "name": "Perplexity AI",
+        "category": "Research",
+        "pricing": "Freemium",
+        "description": "AI-powered search engine that provides cited answers.",
+        "website": "https://www.perplexity.ai/",
+        "best_for": "Fact-checking, Academic research"
+    },
+    {
+        "name": "Runway",
+        "category": "Video",
+        "pricing": "Freemium",
+        "description": "Advanced video editing and generation AI tools.",
+        "website": "https://runwayml.com/",
+        "best_for": "Video VFX, Text-to-Video"
+    },
+    {
+        "name": "Zapier",
+        "category": "Automation",
+        "pricing": "Freemium",
+        "description": "Automation platform that connects your apps and services.",
+        "website": "https://zapier.com/",
+        "best_for": "Workflow automation, Connecting apps"
+    },
+    {
+        "name": "Gemini Advanced",
+        "category": "Reasoning",
+        "pricing": "Paid",
+        "description": "Google's most capable AI model for reasoning and coding.",
+        "website": "https://gemini.google.com/",
+        "best_for": "Multimodal tasks, Google ecosystem integration"
+    }
+]
